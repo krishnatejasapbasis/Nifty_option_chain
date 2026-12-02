@@ -1,5 +1,27 @@
 [
   {
+    "time": "11:12",
+    "timestamp": "02-Dec-2026 11:12 IST",
+    "call_oi_chg": 751204,
+    "put_oi_chg": 241831,
+    "diff": -509373,
+    "pcr": 0.89,
+    "opt_signal": "SELL",
+    "vwap": 29272.01,
+    "fut_price": 17923.45,
+    "spot_price": 25599.7,
+    "vwap_signal": "SELL",
+    "nifty_move_pct": -1.13,
+    "nearest_level": 25500,
+    "nearest_label": "S1",
+    "distance_pts": 99.7,
+    "rsi_15m": 22.9,
+    "ema_signal": "SELL",
+    "ema5": 25612.91,
+    "ema13": 25701.8,
+    "bias": "WATCH BULL"
+  },
+  {
     "time": "10:04",
     "timestamp": "02-Dec-2026 10:04 IST",
     "call_oi_chg": 557822,
